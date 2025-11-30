@@ -1,6 +1,6 @@
-# Meme Matcher
+# Memeic
 
-Meme Matcher is a real-time emotion and hand gesture recognition application. It uses your webcam to detect your facial expressions and hand gestures, then displays a corresponding meme image on the screen.
+Memeic is a real-time emotion and hand gesture recognition application. It uses your webcam to detect your facial expressions and hand gestures, then displays a corresponding meme image on the screen.
 
 ## Features
 
