@@ -35,3 +35,9 @@ EMOTION_FILES = {
     "surprise": "surprise.png",
     "neutral": "neutral.png" 
 }
+
+HAND_GESTURE_FILES = {
+    "thumbs_up": "thumbs_up.png",
+    "peace": "peace.png",
+    "rock_on": "rock_on.png",
+}
