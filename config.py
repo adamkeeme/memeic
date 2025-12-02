@@ -6,38 +6,34 @@ MEME_DISPLAY_SIZE = (400, 480)
 SHOW_DEBUG_STATS = True
 
 # ------- TUNING CONSTANTS -------
-# Threshold: Score must be higher than this to beat Neutral
-ACTIVATION_THRESHOLD = 0.45 
+# THRESHOLD: You must score at least 50% to beat Neutral now.
+ACTIVATION_THRESHOLD = 0.6 
 
-# Weights: Boost weak signals (like frowning) so they register
+CONTACT_THRESHOLD = 0.15 
+SMOOTHING_FACTOR = 0.3
+
+# Weights
 WEIGHTS = {
-    "mouthFrown": 2.5,      # Huge boost for Sad
-    "browInnerUp": 1.5,     # Boost for Sad/Worry
-    "browDown": 1.0,        # Normal for Angry
-    "jawOpen": 0.8,         # Reduce Surprise sensitivity slightly
+    "mouthFrown": 2.5,
+    "browInnerUp": 1.5,
+    "browDown": 1.0, 
+    "jawOpen": 0.8,
 }
 
-# --- EMOTION LOGIC ---
-# Defines which muscles trigger which emotion
-EMOTION_LOGIC = {
-    "happy": ["mouthSmileLeft", "mouthSmileRight"],
-    "sad": ["mouthFrownLeft", "mouthFrownRight", "browInnerUp", "mouthPressLeft", "mouthPressRight"],
-    "angry": ["browDownLeft", "browDownRight", "eyeSquintLeft", "eyeSquintRight", "jawClench"],
-    "surprise": ["browOuterUpLeft", "browOuterUpRight", "jawOpen", "eyeWideLeft", "eyeWideRight"],
-    "neutral": [] 
-}
-
-# --- FILES ---
+# --- EMOTION & GESTURE FILES ---
 EMOTION_FILES = {
     "happy": "happy.png",
     "angry": "angry.png",
     "sad": "sad.png",
     "surprise": "surprise.png",
-    "neutral": "neutral.png" 
-}
-
-HAND_GESTURE_FILES = {
+    "neutral": "neutral.png",
+    
     "thumbs_up": "thumbs_up.png",
     "peace": "peace.png",
+    "double_peace": "double_peace.png",
     "rock_on": "rock_on.png",
+    
+    "think": "think.png",       
+    "gun_head": "gun_head.png",
+    "monkey_think": "monkey_think.png"
 }
